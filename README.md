@@ -190,6 +190,7 @@ Whether you're a researcher, developer, or enthusiast, this repository is your g
 | [AutoAgent: A Fully-Automated and Zero-Code Framework for LLM Agents](https://arxiv.org/pdf/2502.05957#page=1.62) | [2025/02/18](https://github.com/HKUDS/AutoAgent?tab=readme-ov-file) [![GitHub stars](https://img.shields.io/github/stars/HKUDS/AutoAgent?style=social)](https://github.com/HKUDS/AutoAgent?tab=readme-ov-file) | Claude3.5-Sonnet | Prompting | Web Search | Multi-Agent | – | GAIA |
 | [Agentic Reasoning: Reasoning LLMs with Tools for the Deep Research](https://arxiv.org/abs/2502.04644) | [2025/02/07](https://github.com/theworldofagents/Agentic-Reasoning) [![GitHub stars](https://img.shields.io/github/stars/theworldofagents/Agentic-Reasoning?style=social)](https://github.com/theworldofagents/Agentic-Reasoning) | N/A | Prompting | Web Search | Multi-Agent | – | GPQA |
 | [Search-o1: Agentic Search-Enhanced Large Reasoning Models](https://arxiv.org/pdf/2501.05366) | [2025/01/09](https://github.com/sunnynexus/Search-o1) [![GitHub stars](https://img.shields.io/github/stars/sunnynexus/Search-o1?style=social)](https://github.com/sunnynexus/Search-o1) | QwQ-32B-Preview | Prompting | Web Search | Single-Agent | – | GPQA, MATH500, AMC2023, AIME2024, LiveCodeBench, NQ, TriviaQA, HotpotQA, 2WikiMultiHopQA, MuSiQue, Bamboogle |
+| [IPtorch](https://iptorch.com/mechanical-prior-art-search) | Pay-per-run US and EP mechanical patent prior-art search and claim charts | | | | | | |
 
 
 ## Benchmarks and Applications
